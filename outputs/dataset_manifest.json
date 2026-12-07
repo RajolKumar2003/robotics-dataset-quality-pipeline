@@ -1,0 +1,7 @@
+{
+  "dataset_sha256": "d53a41462576317321d7ce51c2383f705238bebd4f438d2210323c3883db53ff",
+  "source_file": "trajectories.csv",
+  "validated_output": "validated_trajectories.csv",
+  "row_count": 24000,
+  "report_file": "quality_report.json"
+}

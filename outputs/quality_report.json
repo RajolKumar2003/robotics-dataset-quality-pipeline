@@ -1,0 +1,29 @@
+{
+  "dataset_file": "trajectories.csv",
+  "sha256": "d53a41462576317321d7ce51c2383f705238bebd4f438d2210323c3883db53ff",
+  "row_count": 24000,
+  "episode_count": 20,
+  "missing_required_cells": 0,
+  "invalid_episode_values": 0,
+  "duplicate_episode_step_keys": 0,
+  "episodes_with_strictly_increasing_timestamps": 20,
+  "episodes_with_timestamp_issues": [],
+  "joint_limit_violations": 0,
+  "iqr_outlier_flags": {
+    "position_error_m": 4517,
+    "joint1_velocity_rad_s": 8653,
+    "joint2_velocity_rad_s": 5421
+  },
+  "sampling_interval_statistics": {
+    "interval_count": 23980,
+    "mean_interval_s": 0.0019999999999999996,
+    "std_interval_s": 9.165055909816696e-17,
+    "min_interval_s": 0.0019999999999997797,
+    "max_interval_s": 0.002000000000000224,
+    "nonpositive_intervals": 0
+  },
+  "data_origin_counts": {
+    "unspecified": 24000
+  },
+  "validation_policy": "Diagnostic flags do not automatically delete records; review before exclusion."
+}
